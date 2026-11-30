@@ -8,11 +8,22 @@ using System.Windows.Forms;
 
 namespace eydvzegvfbh
 {
-    public partial class UserControl1 : UserControl
+    public partial class Form6 : Form
     {
-        public UserControl1()
+        public Form6()
         {
             InitializeComponent();
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+            this.Close();
+
+        }
+
+        private void Form6_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

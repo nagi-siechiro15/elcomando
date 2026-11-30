@@ -28,56 +28,119 @@
         /// </summary>
         private void InitializeComponent()
         {
-            menuStrip1 = new MenuStrip();
-            form1ToolStripMenuItem = new ToolStripMenuItem();
-            form2ToolStripMenuItem = new ToolStripMenuItem();
-            menuStrip1.SuspendLayout();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form4));
+            button2 = new ReaLTaiizor.Controls.Button();
+            button1 = new ReaLTaiizor.Controls.Button();
+            button3 = new ReaLTaiizor.Controls.Button();
+            button4 = new ReaLTaiizor.Controls.Button();
+            lostPanel1 = new ReaLTaiizor.Controls.LostPanel();
+            panel1 = new Panel();
+            lostPanel1.SuspendLayout();
             SuspendLayout();
             // 
-            // menuStrip1
+            // button2
             // 
-            menuStrip1.ImageScalingSize = new Size(20, 20);
-            menuStrip1.Items.AddRange(new ToolStripItem[] { form1ToolStripMenuItem, form2ToolStripMenuItem });
-            menuStrip1.Location = new Point(0, 0);
-            menuStrip1.Name = "menuStrip1";
-            menuStrip1.Size = new Size(967, 28);
-            menuStrip1.TabIndex = 0;
-            menuStrip1.Text = "menuStrip1";
+            button2.BackColor = Color.Transparent;
+            button2.BorderColor = Color.FromArgb(32, 34, 37);
+            button2.EnteredBorderColor = Color.FromArgb(165, 37, 37);
+            button2.EnteredColor = Color.FromArgb(32, 34, 37);
+            resources.ApplyResources(button2, "button2");
+            button2.Image = null;
+            button2.ImageAlign = ContentAlignment.MiddleLeft;
+            button2.InactiveColor = Color.FromArgb(32, 34, 37);
+            button2.Name = "button2";
+            button2.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            button2.PressedColor = Color.FromArgb(165, 37, 37);
+            button2.TextAlignment = StringAlignment.Center;
+            button2.Click += button2_Click;
             // 
-            // form1ToolStripMenuItem
+            // button1
             // 
-            form1ToolStripMenuItem.Name = "form1ToolStripMenuItem";
-            form1ToolStripMenuItem.Size = new Size(63, 24);
-            form1ToolStripMenuItem.Text = "form1";
-            form1ToolStripMenuItem.Click += form1ToolStripMenuItem_Click;
+            button1.BackColor = Color.Transparent;
+            button1.BorderColor = Color.FromArgb(32, 34, 37);
+            button1.EnteredBorderColor = Color.FromArgb(165, 37, 37);
+            button1.EnteredColor = Color.FromArgb(32, 34, 37);
+            resources.ApplyResources(button1, "button1");
+            button1.Image = null;
+            button1.ImageAlign = ContentAlignment.MiddleLeft;
+            button1.InactiveColor = Color.FromArgb(32, 34, 37);
+            button1.Name = "button1";
+            button1.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            button1.PressedColor = Color.FromArgb(165, 37, 37);
+            button1.TextAlignment = StringAlignment.Center;
+            button1.Click += button1_Click;
             // 
-            // form2ToolStripMenuItem
+            // button3
             // 
-            form2ToolStripMenuItem.Name = "form2ToolStripMenuItem";
-            form2ToolStripMenuItem.Size = new Size(63, 24);
-            form2ToolStripMenuItem.Text = "form2";
-            form2ToolStripMenuItem.Click += form2ToolStripMenuItem_Click;
+            button3.BackColor = Color.Transparent;
+            button3.BorderColor = Color.FromArgb(32, 34, 37);
+            button3.EnteredBorderColor = Color.FromArgb(165, 37, 37);
+            button3.EnteredColor = Color.FromArgb(32, 34, 37);
+            resources.ApplyResources(button3, "button3");
+            button3.Image = null;
+            button3.ImageAlign = ContentAlignment.MiddleLeft;
+            button3.InactiveColor = Color.FromArgb(32, 34, 37);
+            button3.Name = "button3";
+            button3.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            button3.PressedColor = Color.FromArgb(165, 37, 37);
+            button3.TextAlignment = StringAlignment.Center;
+            button3.Click += button3_Click;
+            // 
+            // button4
+            // 
+            button4.BackColor = Color.Transparent;
+            button4.BorderColor = Color.FromArgb(32, 34, 37);
+            button4.EnteredBorderColor = Color.FromArgb(165, 37, 37);
+            button4.EnteredColor = Color.FromArgb(32, 34, 37);
+            resources.ApplyResources(button4, "button4");
+            button4.Image = null;
+            button4.ImageAlign = ContentAlignment.MiddleLeft;
+            button4.InactiveColor = Color.FromArgb(32, 34, 37);
+            button4.Name = "button4";
+            button4.PressedBorderColor = Color.FromArgb(165, 37, 37);
+            button4.PressedColor = Color.FromArgb(165, 37, 37);
+            button4.TextAlignment = StringAlignment.Center;
+            button4.Click += button4_Click;
+            // 
+            // lostPanel1
+            // 
+            lostPanel1.BackColor = Color.FromArgb(63, 63, 70);
+            lostPanel1.Controls.Add(button3);
+            lostPanel1.Controls.Add(button2);
+            lostPanel1.Controls.Add(button1);
+            lostPanel1.Controls.Add(button4);
+            resources.ApplyResources(lostPanel1, "lostPanel1");
+            lostPanel1.ForeColor = Color.White;
+            lostPanel1.Name = "lostPanel1";
+            lostPanel1.ShowText = true;
+            lostPanel1.Click += lostPanel1_Click;
+            // 
+            // panel1
+            // 
+            resources.ApplyResources(panel1, "panel1");
+            panel1.Name = "panel1";
+            panel1.Paint += panel1_Paint;
             // 
             // Form4
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            resources.ApplyResources(this, "$this");
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(967, 519);
-            Controls.Add(menuStrip1);
-            MainMenuStrip = menuStrip1;
+            Controls.Add(panel1);
+            Controls.Add(lostPanel1);
+            FormBorderStyle = FormBorderStyle.None;
             Name = "Form4";
-            Text = "Form4";
+            TransparencyKey = Color.Fuchsia;
             Load += Form4_Load;
-            menuStrip1.ResumeLayout(false);
-            menuStrip1.PerformLayout();
+            lostPanel1.ResumeLayout(false);
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion
-
-        private MenuStrip menuStrip1;
-        private ToolStripMenuItem form1ToolStripMenuItem;
-        private ToolStripMenuItem form2ToolStripMenuItem;
+        private ReaLTaiizor.Controls.Button button2;
+        private ReaLTaiizor.Controls.Button button1;
+        private ReaLTaiizor.Controls.Button button3;
+        private ReaLTaiizor.Controls.Button button4;
+        private ReaLTaiizor.Controls.LostPanel lostPanel1;
+        private Panel panel1;
     }
 }

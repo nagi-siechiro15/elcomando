@@ -86,6 +86,11 @@ namespace eydvzegvfbh
             panel1.Controls.Add(client_Ctrl);
 
         }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }
 

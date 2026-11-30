@@ -52,6 +52,7 @@
             label3 = new Label();
             label2 = new Label();
             label1 = new Label();
+            button10 = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
             SuspendLayout();
@@ -81,6 +82,7 @@
             button9.TabIndex = 92;
             button9.Text = "Enregistrer";
             button9.UseVisualStyleBackColor = true;
+            button9.Click += button9_Click;
             // 
             // button8
             // 
@@ -178,6 +180,7 @@
             button1.TabIndex = 81;
             button1.Text = "Ajouter";
             button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
             // 
             // dataGridView1
             // 
@@ -262,10 +265,21 @@
             label1.TabIndex = 71;
             label1.Text = "Gestion produit";
             // 
+            // button10
+            // 
+            button10.Location = new Point(775, 339);
+            button10.Name = "button10";
+            button10.Size = new Size(94, 29);
+            button10.TabIndex = 95;
+            button10.Text = "af word";
+            button10.UseVisualStyleBackColor = true;
+            button10.Click += button10_Click;
+            // 
             // product_ctrl
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
+            Controls.Add(button10);
             Controls.Add(label7);
             Controls.Add(comboBox2);
             Controls.Add(button9);
@@ -325,5 +339,6 @@
         private Label label3;
         private Label label2;
         private Label label1;
+        private Button button10;
     }
 }

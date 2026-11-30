@@ -10,46 +10,102 @@ namespace eydvzegvfbh
 {
     public partial class Form4 : Form
     {
+        product_ctrl product_Ctrl = new product_ctrl();
+        category_ctrl category_Ctrl = new category_ctrl();
+        cllient_ctrl client_Ctrl = new cllient_ctrl();
+
+
         public Form4()
         {
             InitializeComponent();
+
         }
-        UserControl1 userControl1 = new UserControl1();
-        UserControl2 userControl2 = new UserControl2();
 
         private void Form4_Load(object sender, EventArgs e)
         {
+            foreach (Control ctrl in panel1.Controls)
+            {
+                if (ctrl is UserControl)
+                {
+                    panel1.Controls.Remove(ctrl);
+                    ctrl.Dispose();
+                }
+            }
+
+            product_ctrl p = new product_ctrl();
+            p.Dock = DockStyle.Fill;
+            panel1.Controls.Add(p);
+
 
 
         }
 
-        private void form1ToolStripMenuItem_Click(object sender, EventArgs e)
+        private void lostPanel1_Click(object sender, EventArgs e)
         {
 
-
-            if (userControl2.Dock == DockStyle.Fill&& userControl2 != null)
-            {
-                this.Controls.Remove(userControl2);
-
-            }
-            userControl1 = new UserControl1();
-            userControl1.Dock = DockStyle.Fill;
-            this.Controls.Add(userControl1);
-
-
         }
 
-        private void form2ToolStripMenuItem_Click(object sender, EventArgs e)
+
+        private void button2_Click(object sender, EventArgs e)
         {
-            if (userControl1.Dock == DockStyle.Fill&& userControl1 != null)
-            {
-                this.Controls.Remove(userControl1);
-            }
-            userControl2 = new UserControl2();
-            userControl2.Dock = DockStyle.Fill;
-            this.Controls.Add(userControl2);
+            this.Close();
         }
 
+        private void button3_Click(object sender, EventArgs e)
+        {
+            foreach (Control ctrl in panel1.Controls)
+            {
+                if (ctrl is UserControl)
+                {
+                    panel1.Controls.Remove(ctrl);
+                    ctrl.Dispose();
+                }
+            }
 
+            category_Ctrl = new category_ctrl();
+            category_Ctrl.Dock = DockStyle.Fill;
+            panel1.Controls.Add(category_Ctrl);
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            foreach (Control ctrl in panel1.Controls)
+            {
+                if (ctrl is UserControl)
+                {
+                    panel1.Controls.Remove(ctrl);
+                    ctrl.Dispose();
+                }
+            }
+
+            product_Ctrl = new product_ctrl();
+            product_Ctrl.Dock = DockStyle.Fill;
+            panel1.Controls.Add(product_Ctrl);
+
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+
+            foreach (Control ctrl in panel1.Controls)
+            {
+                if (ctrl is UserControl)
+                {
+                    panel1.Controls.Remove(ctrl);
+                    ctrl.Dispose();
+                }
+            }
+            client_Ctrl = new cllient_ctrl();
+            client_Ctrl.Dock = DockStyle.Fill;
+            panel1.Controls.Add(client_Ctrl);
+
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }
+
+
