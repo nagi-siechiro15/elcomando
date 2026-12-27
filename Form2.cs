@@ -370,7 +370,7 @@ namespace eydvzegvfbh
             cmd.Parameters.AddWithValue("@name", textBox1.Text);
             cmd.Parameters.AddWithValue("@id_category", comboBox2.SelectedValue);
 
-            cmd.Parameters.AddWithValue("@prix", decimal.TryParse(textBox2.Text, out decimal prixValue));
+            cmd.Parameters.AddWithValue("@prix", decimal.TryParse(textBox2.Text, out decimal prixValue) ? prixValue : DBNull.Value);
 
             cmd.Parameters.AddWithValue("@quantity", numericUpDown1.Value);
             cmd.Parameters.AddWithValue("@id_product", comboBox1.SelectedValue);
